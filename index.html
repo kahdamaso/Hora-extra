@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Formulário – Horas Extraordinárias</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="sheet" role="document" aria-label="Formulário para Concessão de Horas Extraordinárias">
+    <!-- Cabeçalho -->
+    <header class="header">
+      <div class="header__left">
+        <img class="logo" src="brasao_bom_despacho.png" alt="Brasão do Município de Bom Despacho" />
+      </div>
+
+      <div class="header__center">
+        <p class="org">Prefeitura Municipal de Bom Despacho</p>
+        <p class="org">Estado de Minas Gerais</p>
+        <p class="org">Secretaria Municipal Administração</p>
+      </div>
+
+      <div class="header__right" aria-hidden="true"></div>
+    </header>
+
+    <h1 class="title">Formulário para Concessão de Horas Extraordinárias</h1>
+
+    <section class="considerandos">
+      <p>Considerando o Art. 141 da Lei n° 1.321/91 e o Decreto 5.486/2013;</p>
+      <p>Considerando que por extrema necessidade do serviço publico e em caráter excepcional o servidor realizou horas extras;</p>
+      <p>Solicito ao senhor Secretário de Administração que seja providenciado o pagamento conforme segue:</p>
+    </section>
+
+    <!-- Identificação -->
+    <section class="block">
+      <div class="row row-1">
+        <label class="field">
+          <span class="label">Nome:</span>
+          <input class="input" type="text" />
+        </label>
+
+        <label class="field">
+          <span class="label">CPF:</span>
+          <input class="input" type="text" />
+        </label>
+
+        <div class="field field-inline">
+          <span class="label">Vínculo:</span>
+          <label class="check"><input type="checkbox" /> Efetivo</label>
+          <label class="check"><input type="checkbox" /> Contratado</label>
+        </div>
+      </div>
+
+      <div class="row row-2">
+        <label class="field">
+          <span class="label">Cargo:</span>
+          <input class="input" type="text" />
+        </label>
+
+        <label class="field">
+          <span class="label">Lotação:</span>
+          <input class="input" type="text" />
+        </label>
+
+        <label class="field">
+          <span class="label">Gerência:</span>
+          <input class="input" type="text" />
+        </label>
+      </div>
+    </section>
+
+    <!-- Tabela -->
+    <section class="block">
+      <div class="table" id="tabela-horas">
+        <div class="thead">
+          <div>Data</div>
+          <div>Horas</div>
+          <div>Motivo</div>
+          <div>Quantidade de horas</div>
+        </div>
+
+        <!-- 7 linhas -->
+        <!-- Dica: se você quiser mais linhas, copie e cole um bloco .trow -->
+        <div class="trow" data-row>
+          <div><input class="cell" type="date" /></div>
+
+          <div class="hours">
+            <input class="cell small" type="time" data-start />
+            <span class="sep">às</span>
+            <input class="cell small" type="time" data-end />
+          </div>
+
+          <div><input class="cell" type="text" /></div>
+
+          <div class="qty">
+            <input class="cell tiny" type="number" min="0" step="1" data-qh />
+            <span class="sep">h</span>
+            <input class="cell tiny" type="number" min="0" max="59" step="1" data-qm />
+            <span class="sep">min</span>
+          </div>
+        </div>
+
+        <div class="trow" data-row>
+          <div><input class="cell" type="date" /></div>
+          <div class="hours">
+            <input class="cell small" type="time" data-start />
+            <span class="sep">às</span>
+            <input class="cell small" type="time" data-end />
+          </div>
+          <div><input class="cell" type="text" /></div>
+          <div class="qty">
+            <input class="cell tiny" type="number" min="0" step="1" data-qh />
+            <span class="sep">h</span>
+            <input class="cell tiny" type="number" min="0" max="59" step="1" data-qm />
+            <span class="sep">min</span>
+          </div>
+        </div>
+
+        <div class="trow" data-row>
+          <div><input class="cell" type="date" /></div>
+          <div class="hours">
+            <input class="cell small" type="time" data-start />
+            <span class="sep">às</span>
+            <input class="cell small" type="time" data-end />
+          </div>
+          <div><input class="cell" type="text" /></div>
+          <div class="qty">
+            <input class="cell tiny" type="number" min="0" step="1" data-qh />
+            <span class="sep">h</span>
+            <input class="cell tiny" type="number" min="0" max="59" step="1" data-qm />
+            <span class="sep">min</span>
+          </div>
+        </div>
+
+        <div class="trow" data-row>
+          <div><input class="cell" type="date" /></div>
+          <div class="hours">
+            <input class="cell small" type="time" data-start />
+            <span class="sep">às</span>
+            <input class="cell small" type="time" data-end />
+          </div>
+          <div><input class="cell" type="text" /></div>
+          <div class="qty">
+            <input class="cell tiny" type="number" min="0" step="1" data-qh />
+            <span class="sep">h</span>
+            <input class="cell tiny" type="number" min="0" max="59" step="1" data-qm />
+            <span class="sep">min</span>
+          </div>
+        </div>
+
+        <div class="trow" data-row>
+          <div><input class="cell" type="date" /></div>
+          <div class="hours">
+            <input class="cell small" type="time" data-start />
+            <span class="sep">às</span>
+            <input class="cell small" type="time" data-end />
+          </div>
+          <div><input class="cell" type="text" /></div>
+          <div class="qty">
+            <input class="cell tiny" type="number" min="0" step="1" data-qh />
+            <span class="sep">h</span>
+            <input class="cell tiny" type="number" min="0" max="59" step="1" data-qm />
+            <span class="sep">min</span>
+          </div>
+        </div>
+
+        <div class="trow" data-row>
+          <div><input class="cell" type="date" /></div>
+          <div class="hours">
+            <input class="cell small" type="time" data-start />
+            <span class="sep">às</span>
+            <input class="cell small" type="time" data-end />
+          </div>
+          <div><input class="cell" type="text" /></div>
+          <div class="qty">
+            <input class="cell tiny" type="number" min="0" step="1" data-qh />
+            <span class="sep">h</span>
+            <input class="cell tiny" type="number" min="0" max="59" step="1" data-qm />
+            <span class="sep">min</span>
+          </div>
+        </div>
+
+        <div class="trow" data-row>
+          <div><input class="cell" type="date" /></div>
+          <div class="hours">
+            <input class="cell small" type="time" data-start />
+            <span class="sep">às</span>
+            <input class="cell small" type="time" data-end />
+          </div>
+          <div><input class="cell" type="text" /></div>
+          <div class="qty">
+            <input class="cell tiny" type="number" min="0" step="1" data-qh />
+            <span class="sep">h</span>
+            <input class="cell tiny" type="number" min="0" max="59" step="1" data-qm />
+            <span class="sep">min</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Total -->
+      <div class="total">
+        <span class="label">Total de Horas:</span>
+        <input class="input total__hours" type="number" min="0" step="1" id="total-h" />
+        <span class="sep">h</span>
+        <input class="input total__mins" type="number" min="0" max="59" step="1" id="total-m" />
+        <span class="sep">min</span>
+      </div>
+    </section>
+
+    <!-- Assinatura -->
+    <section class="sign">
+      <p class="sign__title">Autorização do Chefe Imediato</p>
+      <div class="sign__fields">
+        <div class="sign__field">
+          <div class="line"></div>
+          <p class="caption">Data</p>
+        </div>
+        <div class="sign__field">
+          <div class="line"></div>
+          <p class="caption">Nome Completo</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+      <p>Praça Irmã Albuquerque, 45 – Centro – 35600-000 – Bom Despacho-MG</p>
+      <p>Telefone (37) 99106-4871 – www.bomdespacho.mg.gov.br – folhadepagamento@pmbd.mg.gov.br</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
